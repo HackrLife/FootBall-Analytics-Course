@@ -1,44 +1,13 @@
-# Chapter 10 — Tutorial Direction: Heat Maps
+# Chapter 10: Heat Maps
 
-## What This Chapter Is About
-A heat map turns a grid of numbers into a grid of colours. The chapter teaches the `plt.Rectangle` patch geometry, the colourmap + normalisation pipeline, and the luminance formula for automatic text colour. The `build_heatmap()` template covers performance-over-time, team comparison matrices, and data quality audits.
+Builds heat maps from the 2018 World Cup: a players-by-matches grid drawn from `Rectangle` patches with a colour map and `Normalize`, text colour chosen from cell luminance, a diverging grid centred on each player's own average, a reusable `build_heatmap()` function, and a pitch heat map of where two midfielders received the ball, raw and smoothed. The grid covers Croatia's outfield players across their seven matches.
 
-## Three Files Delivered
-| File | Purpose |
-|------|---------|
-| `Chapter_10_Heat_Maps.ipynb` | The Colab notebook |
-| `data/chapter10_heatmap.csv` | 11 players × 10 match ratings |
-| `TUTORIAL_DIRECTION.md` | This document |
+1. Open `Heat Maps Notebook.ipynb` in Colab (or Jupyter) and run the cells in order. The first cells download `statsbomb_per90.py` and `football_style.py` from this repository.
+2. The notebook downloads the 2018 World Cup (about 190 MB, around 15 seconds) into a `data` folder. That folder is yours to keep out of git.
+3. Charts land in `outputs/` as PNG files.
 
-## Learning Objectives
-- [ ] Build a heat map from `plt.Rectangle` patches
-- [ ] Use `plt.cm.RdYlGn` and `plt.Normalize()` to map values to colours
-- [ ] Add a colourbar legend with `plt.colorbar()`
-- [ ] Use the luminance formula to auto-switch text colour
-- [ ] Identify consistency patterns from match-by-match data
-- [ ] Call `build_heatmap()` with any grid data
+What you need: Python 3.10 or later with pandas, numpy and matplotlib. Colab has all of them.
 
-## The Luminance Formula
-```python
-luminance = 0.299*R + 0.587*G + 0.114*B
-text_color = '#111111' if luminance > 0.5 else WHITE
-```
-This is the ITU-R BT.601 standard for perceived brightness. It weights green most heavily because the human eye is most sensitive to green. Never use `(R+G+B)/3` — that gives equal weight to all channels and produces incorrect brightness estimates.
+Credit line: charts from StatsBomb data carry "Data: StatsBomb" and, once you add it, the StatsBomb logo (`credit(fig, logo_path=...)`).
 
-## Colourmap Choices
-| Cmap | Use case |
-|------|----------|
-| `RdYlGn` | Performance (red=poor, green=good) |
-| `Blues` | Intensity (white=low, blue=high) |
-| `RdBu_r` | Diverging (red=negative, blue=positive) |
-| `YlOrRd` | Heat/frequency (yellow=low, red=high) |
-
-## How This Connects Forward
-| Chapter 10 introduces... | Used in... |
-|-------------------------|-----------|
-| `plt.Rectangle` patch | Chapter 8 pizza revisit |
-| `build_heatmap()` | Chapter 18 (scout report — form matrix) |
-| Luminance formula | Any chart with coloured cells needing text labels |
-| `plt.Normalize()` | Chapter 12 (regression — colour by residual size) |
-
-*© 2026 HackrLife Media LLC · BarcaFutbol Analytics Course*
+Data terms: StatsBomb open data may be analysed and shared with credit. It must not be redistributed, so the data is downloaded from StatsBomb and never stored in this repository.

@@ -61,7 +61,7 @@ Status: **Ready** chapters are rebuilt on open data. **Being rebuilt** chapters 
 | 07 | [Radar Charts](Chapter%207/) | Polar coordinates | A dual player radar on any six metrics | Ready |
 | 08 | [Pizza Charts](Chapter%208/) | Wedge geometry and percentiles | A pizza profile on any ten metrics | Ready |
 | 09 | [Scatter Plots](Chapter%209/) | Peer groups and quadrants | A quadrant scatter with a peer group | Ready |
-| 10 | [Heat Maps](Chapter%2010/) | Two-dimensional colour grids | A pitch heat map from event locations | Being rebuilt |
+| 10 | [Heat Maps](Chapter%2010/) | Two-dimensional colour grids | A pitch heat map from event locations | Ready |
 
 ### Part III: Advanced analysis
 
