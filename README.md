@@ -276,6 +276,10 @@ pip install matplotlib scipy pandas numpy jupyter
 
 ---
 
+## About this work
+
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public football sources (FBref, StatsBomb open data, Understat, Transfermarkt), plus synthetic practice datasets labelled as such.
+
 ## Licence
 
 Code: **MIT** — use it, adapt it, build on it freely.
