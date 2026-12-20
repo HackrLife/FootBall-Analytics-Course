@@ -7,8 +7,6 @@
 > *You need to ask the right question, find the right data, and build the right chart.*
 > *This course teaches all three — using football as the language.*
 
-> **New:** the [Open Data Edition](Open%20Data%20Edition/) rebuilds the course on free StatsBomb open data, so anyone can follow along and publish their own work. Chapters 2 and 3 are ready.
-
 ---
 
 ## Who This Course Is For
@@ -27,7 +25,7 @@ By the end of 20 chapters, you will be able to:
 - Load, clean and verify real football data from public sources
 - Frame an analytical argument — not just describe what happened, but explain what it means
 - Publish your work on GitHub in a format that signals professional credibility
-- Package and sell your analysis as a paid product
+- Publish your own analysis, credited to its data source
 
 **No statistics degree required. No data science background required.**
 Just Python, pandas, matplotlib, and a willingness to think carefully about football.
@@ -124,20 +122,12 @@ jupyter notebook
 
 ## The Data
 
-### What's Included in This Course
+The course runs on free, openly available data. Nothing is paid and nothing is hidden.
 
-We have supplied two ready-to-use datasets that power all chapters in this course:
+- **StatsBomb open data** (https://github.com/statsbomb/open-data): event-level data for La Liga 2015/16 and many other competitions. Chapters 2 onwards use it.
+- **Wyscout public match event dataset** (Pappalardo et al., 2019, Scientific Data 6:236, CC BY 4.0): used in later chapters to show the same code working on a second provider.
 
-- **`barcafutbol_master.csv`** — the primary course dataset. Contains career statistics
-  for Lamine Yamal and Bukayo Saka across multiple seasons, plus a 2025/26 peer group
-  of 16 top European wide forwards. All values are per-90-minute averages.
-
-- **`barcafutbol_match.csv`** — match-level data for the Atlético Madrid vs Barcelona
-  La Liga fixture (April 2026), used in the match review chapters.
-
-Both datasets have been compiled, cleaned and verified from professional football
-data platforms including Sofascore, FotMob and Wyscout. They are ready to load
-and use immediately — no data cleaning required.
+StatsBomb's terms ask you to credit StatsBomb and show their logo on anything you publish, and not to redistribute the data or sell analysis built from it. So this repository holds code only. Chapter 2 downloads the data straight from StatsBomb into a local `data/` folder that git ignores.
 
 ### Where to Find Your Own Data
 
@@ -188,23 +178,15 @@ in any league in under 5 minutes.
 
 ## The Design System
 
-All charts in this course share a consistent visual identity —
-the BarcaFutbol Analytics design system, explained fully in Chapter 3.
+Every chart shares one pastel-on-white style, built in Chapter 3: six soft colours, each with a darker edge, dark slate text, a fixed meaning for each colour, and a data credit on every chart.
 
 ```python
-# Copy this palette into any notebook — your charts will look professional
-
-BG      = '#0d1117'   # background — near-black
-WHITE   = '#f0f6fc'   # all text and labels
-GRAY    = '#8b949e'   # grid lines and secondary text
-GOLD    = '#EDBB00'   # accent colour and reference lines
-GREEN   = '#4CAF50'   # elite performance  (≥ 70th percentile)
-YELLOW  = '#ffd60a'   # average performance (40–69th percentile)
-RED     = '#e63946'   # below average       (< 40th percentile)
+from football_style import *      # Chapter 3 module
+apply_theme()
+fig, ax = new_figure("Title", "Subtitle")
 ```
 
-Dark background. Clear hierarchy. Consistent performance tiers.
-The same system used in charts that people pay to read.
+White background, one accent per chart, and the same colours meaning the same things in every chapter.
 
 ---
 
