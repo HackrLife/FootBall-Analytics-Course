@@ -1,0 +1,6 @@
+# StatsBomb's agreement forbids redistributing the data, so no data goes in the repo.
+# Charts stay out until the StatsBomb logo has been added to them.
+data/
+outputs/
+__pycache__/
+.ipynb_checkpoints/

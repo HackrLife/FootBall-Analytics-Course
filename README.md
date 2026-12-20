@@ -7,6 +7,8 @@
 > *You need to ask the right question, find the right data, and build the right chart.*
 > *This course teaches all three — using football as the language.*
 
+> **New:** the [Open Data Edition](Open%20Data%20Edition/) rebuilds the course on free StatsBomb open data, so anyone can follow along and publish their own work. Chapters 2 and 3 are ready.
+
 ---
 
 ## Who This Course Is For
