@@ -1,182 +1,152 @@
 # Football Analytics with Python
-### A Complete Course — From Zero to Publication-Ready Analysis
+### A free course: from zero to publication-ready analysis, on open data
 
-**By HackrLife Media LLC · BarcaFutbol Analytics**
+**By Dev Das · HackrLife**
 
-> *You don't need to be a data scientist to think like one.*
-> *You need to ask the right question, find the right data, and build the right chart.*
-> *This course teaches all three — using football as the language.*
+Learn to turn raw football event data into the charts analysts publish: tables, line charts, bar charts, radars, pizza charts, scatter plots and heat maps, then percentile rankings, expected goals, clustering and a full player comparison, match review and scout report.
 
----
-
-## Who This Course Is For
-
-This course is for **anyone who loves football and is curious about data** —
-regardless of prior Python experience.
-
-If you have never written a line of code in your life, start at Chapter 1.
-If you know some Python but have never built a data visualisation, start at Chapter 3.
-If you can already build charts but want to learn how professional analysts think,
-read Chapter 1 and jump to Chapter 11.
-
-By the end of 20 chapters, you will be able to:
-
-- Build 8 different types of professional football analytics charts
-- Load, clean and verify real football data from public sources
-- Frame an analytical argument — not just describe what happened, but explain what it means
-- Publish your work on GitHub in a format that signals professional credibility
-- Publish your own analysis, credited to its data source
-
-**No statistics degree required. No data science background required.**
-Just Python, pandas, matplotlib, and a willingness to think carefully about football.
+Everything here is free and runs in Google Colab. The data is open, every chart carries its data credit, and every chapter produces code you can reuse.
 
 ---
 
-## The Course at a Glance
+## Who this course is for
 
-| Part | Chapters | What You Learn |
-|------|----------|----------------|
-| **I — Foundations** | 1–4 | Analytical thinking, data loading, design systems, tables |
-| **II — Core Charts** | 5–10 | Line charts, bars, radars, pizza charts, scatter plots, heat maps |
-| **III — Advanced Analysis** | 11–15 | Percentiles, correlation, xG, career modelling, clustering |
-| **IV — The Full Project** | 16–20 | Player comparison, match review, scout report, publishing, portfolio |
+Anyone who likes football and is curious about data. If you have never written a line of code, start at Chapter 1. If you already know some Python, start at Chapter 3 and read Chapter 1 for the way of thinking. If you can build charts and want to learn how analysts frame an argument, read Chapter 1 and go to Chapter 11.
 
-**Each chapter:**
-- Answers one real football question
-- Teaches one skill
-- Produces one reusable code template
-- Takes 30–45 minutes to complete
+By Chapter 20 you will be able to:
+
+- load event data, turn it into a clean per-90 player table, and check that it is right
+- choose the right chart for a question, and build it in a consistent style
+- argue a point with data instead of describing what happened
+- publish your work on GitHub with the data properly credited
+
+No statistics degree is needed. You need Python, pandas, matplotlib and a willingness to think carefully about football.
 
 ---
 
-## Chapter List
+## What every chapter covers
 
-### PART I — FOUNDATIONS
-*For absolute beginners. No prior Python knowledge assumed.*
+Each chapter follows the same pattern, so that you can find what you need.
 
-| # | Chapter | Key Skill | What You Build |
-|---|---------|-----------|----------------|
-| 01 | [The Analytical Question](Chapter-01-The-Analytical-Question/) | Analytical framing | Your first chart + the design system |
-| 02 | [Your First Dataset](Chapter-02-Your-First-Dataset/) | Data acquisition | A clean player comparison CSV |
-| 03 | [Themes and Colour Palettes](Chapter-03-Themes-and-Colour-Palettes/) | Visual design | A reusable colour system for any analysis |
-| 04 | [Tables That Tell Stories](Chapter-04-Tables-That-Tell-Stories/) | Pandas styling | A publication-ready stats table |
-
-### PART II — CORE CHARTS
-*One chart type per chapter. Fully reusable templates.*
-
-| # | Chapter | Key Skill | What You Build |
-|---|---------|-----------|----------------|
-| 05 | [Line Charts and Career Arcs](Chapter-05-Line-Charts-Career-Arcs/) | Smoothed line charts | A career arc comparing two players |
-| 06 | [Bar Charts for Comparison](Chapter-06-Bar-Charts-for-Comparison/) | Grouped bar charts | A head-to-head metrics bar chart |
-| 07 | [Radar Charts](Chapter-07-Radar-Charts/) | Polar coordinates | A dual player radar — any 6 metrics |
-| 08 | [Pizza Charts](Chapter-08-Pizza-Charts/) | Wedge geometry | A dual pizza profile — any 10 metrics |
-| 09 | [Scatter Plots](Chapter-09-Scatter-Plots/) | Peer group analysis | A quadrant scatter with peer group |
-| 10 | [Heat Maps](Chapter-10-Heat-Maps/) | 2D colour grids | A player performance heat map |
-
-### PART III — ADVANCED ANALYSIS
-*Going beyond charts into real analytical techniques.*
-
-| # | Chapter | Key Skill | What You Build |
-|---|---------|-----------|----------------|
-| 11 | [Percentile Ranking](Chapter-11-Percentile-Ranking/) | Normalisation | A percentile benchmark system |
-| 12 | [Correlation and Regression](Chapter-12-Correlation-Regression/) | Statistical relationships | A regression analysis with football data |
-| 13 | [xG and Expected Metrics](Chapter-13-xG-and-Expected-Metrics/) | Expected value | An xG overperformance chart |
-| 14 | [Career Trajectory Modelling](Chapter-14-Career-Trajectory-Modelling/) | Trend analysis | A career peak and decline model |
-| 15 | [Clustering Players](Chapter-15-Clustering-Players/) | Machine learning basics | A player type cluster analysis |
-
-### PART IV — THE FULL PROJECT
-*Building a complete published analysis from scratch.*
-
-| # | Chapter | Key Skill | What You Build |
-|---|---------|-----------|----------------|
-| 16 | [Building a Player Comparison](Chapter-16-Player-Comparison/) | Full analysis | 8 charts, one analytical argument |
-| 17 | [Building a Match Review](Chapter-17-Match-Review/) | Match data | A complete match review chart suite |
-| 18 | [Building a Scout Report](Chapter-18-Scout-Report/) | Positional analysis | A one-page scout report |
-| 19 | [Publishing Your Work](Chapter-19-Publishing/) | Distribution | A GitHub repo + Beehiiv post |
-| 20 | [Building Your Portfolio](Chapter-20-Your-Portfolio/) | Credibility signalling | A professional analytics portfolio |
+| Part of the chapter | What it gives you |
+|---|---|
+| **The question** | The football question the chart exists to answer |
+| **Data prep** | Which StatsBomb events and columns to use, how to filter them and how to turn them into per-90 numbers |
+| **The build** | The chart built in steps, ending as a function you can reuse |
+| **Colours and fonts** | How the course style is applied to this chart, and why |
+| **When to use it** | Which chart suits which situation, and the common mistakes |
+| **Your turn** | Exercises that change one thing at a time, including a different competition |
 
 ---
 
-## How to Use This Course
+## The chapters
 
-### Option 1 — Google Colab (Recommended for Beginners)
-Click any chapter badge to open it directly in Google Colab.
-No installation required. Just click, read, and run the cells.
+Status: **Ready** chapters are rebuilt on open data. **Being rebuilt** chapters still contain the earlier version of the notebook and are being rewritten on open data, one at a time.
 
-[![Open Chapter 01 in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/HackrLife/Football-Analytics/blob/main/The-Football-Analytics-Course/Chapter-01-The-Analytical-Question/Chapter_01_The_Analytical_Question.ipynb)
+### Part I: Foundations
 
-### Option 2 — View on nbviewer (Read Without Running)
-See all charts rendered without running any code.
+| # | Chapter | What you learn | What you build | Status |
+|---|---------|----------------|----------------|--------|
+| 01 | [The Analytical Question](Chapter%201/) | Asking an arguable question, per-90 rates, chart choice | A bar chart and a finishers-vs-creators scatter from the 2018 World Cup | Ready |
+| 02 | [How to Model Data](Chapter%202/) | Event data to a clean player table, with checks | A per-90 table for La Liga 2015/16 | Ready |
+| 03 | [Colours and Themes](Chapter%203/) | A reusable visual style and credit line | The `football_style` module | Ready |
+| 04 | [Data Tables](Chapter%204/) | Styling tables with pandas | A publication-ready stats table | Being rebuilt |
 
-[▶ View Chapter 01 on nbviewer](https://nbviewer.org/github/HackrLife/Football-Analytics/blob/main/The-Football-Analytics-Course/Chapter-01-The-Analytical-Question/Chapter_01_The_Analytical_Question.ipynb)
+### Part II: Core charts
 
-### Option 3 — Clone the Repo (For Local Development)
+| # | Chapter | What you learn | What you build | Status |
+|---|---------|----------------|----------------|--------|
+| 05 | [Career Arc](Chapter%205/) | Line charts and smoothing | A career arc comparing two players | Being rebuilt |
+| 06 | [Comparison Bar Charts](Chapter%206/) | Grouped bars | A head-to-head metrics bar chart | Being rebuilt |
+| 07 | [Radar Charts](Chapter%207/) | Polar coordinates | A dual player radar on any six metrics | Being rebuilt |
+| 08 | [Pizza Charts](Chapter%208/) | Wedge geometry and percentiles | A pizza profile on any ten metrics | Being rebuilt |
+| 09 | [Scatter Plots](Chapter%209/) | Peer groups and quadrants | A quadrant scatter with a peer group | Being rebuilt |
+| 10 | [Heat Maps](Chapter%2010/) | Two-dimensional colour grids | A pitch heat map from event locations | Being rebuilt |
+
+### Part III: Advanced analysis
+
+| # | Chapter | What you learn | What you build | Status |
+|---|---------|----------------|----------------|--------|
+| 11 | Percentile Ranking | Normalisation against a peer group | A percentile benchmark system | Planned |
+| 12 | Correlation and Regression | Statistical relationships | A regression analysis on football data | Planned |
+| 13 | xG and Expected Metrics | Expected value | An xG over- and under-performance chart | Planned |
+| 14 | Career Trajectory Modelling | Trend analysis | A career peak and decline model | Planned |
+| 15 | Clustering Players | Machine learning basics | A player-type cluster analysis | Planned |
+
+### Part IV: The full project
+
+| # | Chapter | What you learn | What you build | Status |
+|---|---------|----------------|----------------|--------|
+| 16 | Building a Player Comparison | A full analysis from question to verdict | Eight charts and one argument | Planned |
+| 17 | Building a Match Review | Match-level event data | A complete match review chart suite | Planned |
+| 18 | Building a Scout Report | Positional analysis | A one-page scout report | Planned |
+| 19 | Publishing Your Work | Distribution and crediting | A GitHub repository and a write-up | Planned |
+| 20 | Building Your Portfolio | Showing your work | A professional analytics portfolio | Planned |
+
+---
+
+## How to use the course
+
+**Google Colab (easiest).** Open a chapter's notebook from GitHub with Colab's "Open in Colab" option and run the cells in order. Nothing to install.
+
+**Locally.**
+
 ```bash
-git clone https://github.com/HackrLife/Football-Analytics.git
-cd Football-Analytics/The-Football-Analytics-Course
-pip install -r requirements.txt
+git clone https://github.com/HackrLife/FootBall-Analytics-Course.git
+cd FootBall-Analytics-Course
+pip install pandas numpy matplotlib jupyter
 jupyter notebook
 ```
 
+Run every chapter from the same working folder. Chapter 2 saves the player table to a `data/` folder and later chapters read from it.
+
 ---
 
-## The Data
+## The data
 
-The course runs on free, openly available data. Nothing is paid and nothing is hidden.
+The course runs on free, openly available data.
 
-- **StatsBomb open data** (https://github.com/statsbomb/open-data): event-level data for La Liga 2015/16 and many other competitions. Chapters 2 onwards use it.
+- **StatsBomb open data** (https://github.com/statsbomb/open-data): event-level data for many competitions. Chapters 1 to 3 use the 2018 World Cup and La Liga 2015/16.
 - **Wyscout public match event dataset** (Pappalardo et al., 2019, Scientific Data 6:236, CC BY 4.0): used in later chapters to show the same code working on a second provider.
 
-StatsBomb's terms ask you to credit StatsBomb and show their logo on anything you publish, and not to redistribute the data or sell analysis built from it. So this repository holds code only. Chapter 2 downloads the data straight from StatsBomb into a local `data/` folder that git ignores.
+StatsBomb's Public Data User Agreement asks you to credit StatsBomb and show the StatsBomb logo on anything you publish from the data, not to redistribute the data, and not to sell it or analysis derived from it. You can also register your interest at https://statsbomb.com/resource-centre. This repository therefore holds code only. Chapter 2 downloads the data straight from StatsBomb into a `data/` folder that git ignores, and the logo comes from the StatsBomb Media Pack.
 
-### Where to Find Your Own Data
+If you use the Wyscout dataset, please cite both papers listed on its figshare page: https://figshare.com/collections/Soccer_match_event_dataset/4415000
 
-Once you have completed the course and want to build your own analyses,
-here are the best free and public data sources:
+### Where to find more data
 
-| Source | What It Contains | Best For |
-|--------|-----------------|----------|
-| [StatsBomb Open Data](https://github.com/statsbomb/open-data) | Free event-level data for selected competitions | Advanced match analysis, xG models |
-| [FBref](https://fbref.com) | Comprehensive player and team stats, all major leagues | Season stats, player comparison |
-| [Kaggle Football Datasets](https://www.kaggle.com/datasets?search=football) | Community-curated datasets, historical data | Exploratory analysis, modelling |
-| [football-data.co.uk](https://football-data.co.uk) | Historical match results and odds data | Regression, prediction models |
-| [understat.com](https://understat.com) | xG data for top European leagues | Expected metrics analysis |
-| [transfermarkt](https://transfermarkt.com) | Market values, career history, transfer data | Career arc, valuation analysis |
+| Source | What it contains | Best for |
+|--------|------------------|----------|
+| [StatsBomb Open Data](https://github.com/statsbomb/open-data) | Event data for selected competitions | Match analysis, xG, per-90 tables |
+| [Wyscout public dataset](https://figshare.com/collections/Soccer_match_event_dataset/4415000) | Events for five leagues (2017/18), the 2018 World Cup and Euro 2016 | A second provider to compare against |
+| [football-data.co.uk](https://football-data.co.uk) | Historical match results and odds | Regression, prediction |
 
-Chapter 2 walks through how to collect, structure and verify data from any of
-these sources into a clean CSV ready for analysis.
+Check the terms of any source before you publish work built on it.
 
 ---
 
-## The Reusability Principle
+## The reusability principle
 
-Every chart in this course follows the same structure:
+Every chart follows the same three steps.
 
 ```python
-# ── 1. DATA ─────────────────────────────────────────────
-# Change these values to use any players, any stats
-player_1_name   = 'Lamine Yamal'
-player_2_name   = 'Bukayo Saka'
-metric_values   = [88, 82, 92, 75, 72, 90]   # ← change these numbers
+# 1. DATA: filter the player table
+pool = season[(season["minutes"] >= 270) & season["position_group"].isin(["AM", "W", "FW"])]
 
-# ── 2. COLOURS ──────────────────────────────────────────
-# Change these to match any team or publication brand
-player_1_colour = '#A50044'   # ← change this hex code
-player_2_colour = '#f0f6fc'   # ← change this hex code
+# 2. STYLE: one line, defined in Chapter 3
+apply_theme()
 
-# ── 3. CHART ────────────────────────────────────────────
-# This section never changes — it is the reusable template
-build_chart(player_1_name, player_2_name,
-            metric_values, player_1_colour, player_2_colour)
+# 3. CHART: change the metrics, keep the structure
+fig, ax = new_figure("Title that states the point", "Scope of the data")
+ax.scatter(pool["npxg_p90"], pool["xa_p90"], **style_marks(SKY))
+credit(fig, STATSBOMB_CREDIT, "Competition and season")
 ```
 
-**Three things to change. Everything else stays the same.**
-By Chapter 7, you can produce a professional radar chart for any two players
-in any league in under 5 minutes.
+Change the data and the labels, and the rest stays the same.
 
 ---
 
-## The Design System
+## The design system
 
 Every chart shares one pastel-on-white style, built in Chapter 3: six soft colours, each with a darker edge, dark slate text, a fixed meaning for each colour, and a data credit on every chart.
 
@@ -186,60 +156,14 @@ apply_theme()
 fig, ax = new_figure("Title", "Subtitle")
 ```
 
-White background, one accent per chart, and the same colours meaning the same things in every chapter.
-
 ---
 
-## What Makes This Course Different
+## Roadmap
 
-**Most data science courses teach skills.**
-This course teaches skills *in service of arguments.*
-
-Every chapter answers a real football question that had a genuinely uncertain
-answer before the analysis was built. The student doesn't learn how to make
-a radar chart — they learn how to use a radar chart to argue that Lamine Yamal's
-attacking profile is statistically unprecedented for a player his age.
-
-**Most football analytics content is descriptive.**
-This course is argumentative.
-
-There is a difference between saying *"Yamal scores 0.6 goals per 90"* and saying
-*"Yamal converts above his expected goals by +0.19 — consistently, across two seasons —
-which means the model undervalues his finishing ability."*
-
-The first is a fact. The second is an insight. This course teaches you how to produce
-the second from the first, every time.
-
----
-
-## Roadmap — Coming Soon
-
-- 🎥 **Video walkthroughs** — 15-minute video for each chapter, showing the
-  notebook running live with analytical commentary
-- 🎙️ **Audio episodes** — "The analytical question behind this chart" —
-  10-minute podcast per chapter, no code required, just football thinking
-- 📝 **Exercises** — build-it-yourself challenges at the end of each chapter,
-  with a new dataset and a blank template
-- 🏆 **Community showcase** — best student charts featured in the
-  BarcaFutbol newsletter each month
-- 🎓 **Full MOOC** — structured course with assessments, peer review,
-  and a completion certificate
-
----
-
-## About This Course
-
-This course was built alongside the BarcaFutbol player comparison article
-*"What Do You Get When You Pit Lamine Against Saka?"* — a 3,000-word
-analytical piece with 8 original data visualisations, published April 2026.
-
-Every chart in the course is a real chart from that real article.
-Every analytical question is the actual question the analysis was trying to answer.
-The course teaches you how the work was built — not a simplified version of it.
-
-**BarcaFutbol** covers FC Barcelona through data, tactics, and long-form writing.
-**HackrLife Media LLC** produces analytical content across football, AI, finance
-and growth marketing.
+- Video walkthroughs for each chapter
+- Audio episodes on the question behind each chart
+- Further exercises with fresh competitions
+- The rest of the chapters above, rebuilt or written on open data
 
 ---
 
@@ -247,31 +171,20 @@ and growth marketing.
 
 ```
 matplotlib >= 3.8
-scipy      >= 1.11
 pandas     >= 2.0
 numpy      >= 1.26
 jupyter    >= 1.0
-```
-
-Install everything in one line:
-```bash
-pip install matplotlib scipy pandas numpy jupyter
 ```
 
 ---
 
 ## About this work
 
-Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer. Data comes from public football sources (FBref, StatsBomb open data, Understat, Transfermarkt), plus synthetic practice datasets labelled as such.
+Built by Dev Das as a personal project, on my own time and equipment. It is not connected to or endorsed by any employer.
 
 ## Licence
 
-Code: **MIT** — use it, adapt it, build on it freely.
-Written content and analysis: © 2026 HackrLife Media LLC / BarcaFutbol.
+Code: **MIT**. Use it, adapt it, build on it freely.
+Written content: © 2026 HackrLife Media LLC.
 
----
-
-*Built with Python, matplotlib, and the conviction that anyone can learn
-to think analytically about football — if you give them the right question.*
-
-**[Start with Chapter 1 →](Chapter-01-The-Analytical-Question/)**
+**[Start with Chapter 1 →](Chapter%201/)**
