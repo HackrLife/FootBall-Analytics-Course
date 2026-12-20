@@ -58,7 +58,7 @@ Status: **Ready** chapters are rebuilt on open data. **Being rebuilt** chapters 
 |---|---------|----------------|----------------|--------|
 | 05 | [Career Arc](Chapter%205/) | Line charts and smoothing | A career arc comparing two players | Ready |
 | 06 | [Comparison Bar Charts](Chapter%206/) | Grouped bars | A head-to-head metrics bar chart | Ready |
-| 07 | [Radar Charts](Chapter%207/) | Polar coordinates | A dual player radar on any six metrics | Being rebuilt |
+| 07 | [Radar Charts](Chapter%207/) | Polar coordinates | A dual player radar on any six metrics | Ready |
 | 08 | [Pizza Charts](Chapter%208/) | Wedge geometry and percentiles | A pizza profile on any ten metrics | Being rebuilt |
 | 09 | [Scatter Plots](Chapter%209/) | Peer groups and quadrants | A quadrant scatter with a peer group | Being rebuilt |
 | 10 | [Heat Maps](Chapter%2010/) | Two-dimensional colour grids | A pitch heat map from event locations | Being rebuilt |
