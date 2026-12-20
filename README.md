@@ -50,7 +50,7 @@ Status: **Ready** chapters are rebuilt on open data. **Being rebuilt** chapters 
 | 01 | [The Analytical Question](Chapter%201/) | Asking an arguable question, per-90 rates, chart choice | A bar chart and a finishers-vs-creators scatter from the 2018 World Cup | Ready |
 | 02 | [How to Model Data](Chapter%202/) | Event data to a clean player table, with checks | A per-90 table for La Liga 2015/16 | Ready |
 | 03 | [Colours and Themes](Chapter%203/) | A reusable visual style and credit line | The `football_style` module | Ready |
-| 04 | [Data Tables](Chapter%204/) | Styling tables with pandas | A publication-ready stats table | Being rebuilt |
+| 04 | [Data Tables](Chapter%204/) | Styling tables with pandas | A publication-ready stats table | Ready |
 
 ### Part II: Core charts
 
